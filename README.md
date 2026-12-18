@@ -1,3 +1,5 @@
+<img src="./signal.png" alt="LatorCCC · Signals &amp; Sound · Electronic Information Engineering">
+
 <p>你好，我是 <strong>LatorCCC</strong>，电子信息工程专业的大四本科生。<br>Hi, I’m <strong>LatorCCC</strong>, a final-year undergraduate in Electronic Information Engineering.</p>
 
 <h2>本科毕设 · Senior project</h2>
